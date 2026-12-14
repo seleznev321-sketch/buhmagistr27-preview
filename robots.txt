@@ -1,0 +1,7 @@
+# ЧЕРНОВИК — индексация закрыта. При запуске заменить на:
+#   User-agent: *
+#   Disallow: /send.php
+#   Disallow: /data/
+#   Sitemap: https://buhmagistr27.ru/sitemap.xml
+User-agent: *
+Disallow: /
