@@ -34,12 +34,22 @@
   }
   var choice = null;
   try { choice = localStorage.getItem('b27_cookie'); } catch (e) { /* без localStorage — спрашиваем каждый раз, счётчик не включаем */ }
-  if (choice === 'yes') startMetrika();
+  // Виджеты отзывов 2ГИС и Яндекса — тоже только после «Принять» (сторонние cookie). Адрес виджета — в data-src блока .widget; пусто — остаётся заглушка со ссылкой.
+  function startWidgets() {
+    document.querySelectorAll('.widget[data-src]').forEach(function (w) {
+      var src = w.getAttribute('data-src');
+      if (!src || w.querySelector('iframe')) return;
+      var f = document.createElement('iframe');
+      f.src = src; f.loading = 'lazy'; f.title = w.getAttribute('data-widget') === 'yandex' ? 'Отзывы на Яндекс Картах' : 'Отзывы в 2ГИС';
+      w.innerHTML = ''; w.appendChild(f);
+    });
+  }
+  if (choice === 'yes') { startMetrika(); startWidgets(); }
   else if (choice !== 'no' && cookie) cookie.classList.add('show');
   function decide(v) {
     try { localStorage.setItem('b27_cookie', v); } catch (e) {}
     if (cookie) cookie.classList.remove('show');
-    if (v === 'yes') startMetrika();
+    if (v === 'yes') { startMetrika(); startWidgets(); }
   }
   var ok = document.getElementById('cookieOk'), no = document.getElementById('cookieNo');
   if (ok) ok.addEventListener('click', function () { decide('yes'); });

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Казначейское сопровождение: платёж проходит проверку">
+  <rect width="320" height="200" rx="18" fill="#e3f6f4"/>
+  <circle cx="270" cy="160" r="50" fill="#dff3f1"/>
+  <g transform="translate(36 36)">
+    <polygon points="64,0 128,30 0,30" fill="#0b7178"/>
+    <rect x="6" y="34" width="116" height="8" rx="2" fill="#0a5a63"/>
+    <g fill="#fff" stroke="#0b7178" stroke-width="2.5">
+      <rect x="14" y="46" width="14" height="62" rx="3"/><rect x="42" y="46" width="14" height="62" rx="3"/>
+      <rect x="72" y="46" width="14" height="62" rx="3"/><rect x="100" y="46" width="14" height="62" rx="3"/>
+    </g>
+    <rect x="0" y="112" width="128" height="14" rx="3" fill="#0a5a63"/>
+    <circle cx="64" cy="18" r="5" fill="#2cc1b3"/>
+  </g>
+  <g fill="none" stroke="#56636c" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9">
+    <line x1="176" y1="100" x2="206" y2="100"/>
+  </g>
+  <g transform="translate(212 48)">
+    <rect x="0" y="0" width="78" height="96" rx="10" fill="#fff" stroke="#0b7178" stroke-width="2.5"/>
+    <rect x="12" y="14" width="40" height="7" rx="3.5" fill="#0a5a63"/>
+    <rect x="12" y="30" width="54" height="5" rx="2.5" fill="#c9d6dc"/>
+    <rect x="12" y="42" width="46" height="5" rx="2.5" fill="#c9d6dc"/>
+    <rect x="12" y="54" width="54" height="5" rx="2.5" fill="#c9d6dc"/>
+    <path d="M39 64 l18 7 v10 c0 9 -8 14 -18 18 c-10 -4 -18 -9 -18 -18 v-10 z" fill="#2cc1b3"/>
+    <polyline points="31,81 37,87 48,75" fill="none" stroke="#062e2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

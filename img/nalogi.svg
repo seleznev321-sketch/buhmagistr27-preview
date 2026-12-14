@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Налоги и отчётность: декларация отправлена в срок">
+  <rect width="320" height="200" rx="18" fill="#e3f6f4"/>
+  <circle cx="54" cy="160" r="52" fill="#dff3f1"/>
+  <g transform="translate(40 30)">
+    <rect x="0" y="0" width="118" height="140" rx="10" fill="#fff" stroke="#0b7178" stroke-width="2.5"/>
+    <rect x="14" y="16" width="62" height="8" rx="4" fill="#0a5a63"/>
+    <rect x="14" y="36" width="90" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="50" width="78" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="70" width="40" height="22" rx="5" fill="#e3f6f4" stroke="#2cc1b3" stroke-width="2"/>
+    <rect x="62" y="70" width="42" height="22" rx="5" fill="#e3f6f4" stroke="#2cc1b3" stroke-width="2"/>
+    <text x="34" y="86" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0b7178" text-anchor="middle">%</text>
+    <text x="83" y="86" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0b7178" text-anchor="middle">₽</text>
+    <rect x="14" y="106" width="90" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="120" width="60" height="6" rx="3" fill="#c9d6dc"/>
+  </g>
+  <g transform="translate(178 46)">
+    <rect x="0" y="0" width="104" height="96" rx="12" fill="#fff" stroke="#0b7178" stroke-width="2.5"/>
+    <rect x="0" y="0" width="104" height="24" rx="12" fill="#0b7178"/>
+    <rect x="0" y="12" width="104" height="12" fill="#0b7178"/>
+    <circle cx="24" cy="12" r="4" fill="#fff"/><circle cx="80" cy="12" r="4" fill="#fff"/>
+    <g fill="#c9d6dc">
+      <rect x="14" y="36" width="14" height="12" rx="3"/><rect x="34" y="36" width="14" height="12" rx="3"/><rect x="54" y="36" width="14" height="12" rx="3"/><rect x="74" y="36" width="14" height="12" rx="3"/>
+      <rect x="14" y="54" width="14" height="12" rx="3"/><rect x="34" y="54" width="14" height="12" rx="3"/><rect x="74" y="54" width="14" height="12" rx="3"/>
+      <rect x="14" y="72" width="14" height="12" rx="3"/><rect x="34" y="72" width="14" height="12" rx="3"/><rect x="54" y="72" width="14" height="12" rx="3"/>
+    </g>
+    <rect x="54" y="54" width="14" height="12" rx="3" fill="#2cc1b3"/>
+  </g>
+  <circle cx="268" cy="150" r="22" fill="#2cc1b3"/>
+  <polyline points="257,150 265,158 280,142" fill="none" stroke="#062e2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

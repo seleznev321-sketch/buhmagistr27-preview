@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Бухгалтерский учёт: документы и отчёт">
+  <rect width="320" height="200" rx="18" fill="#e3f6f4"/>
+  <circle cx="268" cy="40" r="46" fill="#dff3f1"/>
+  <g transform="translate(44 34)">
+    <rect x="18" y="10" width="104" height="134" rx="10" fill="#fff" stroke="#c9d6dc" stroke-width="2"/>
+    <rect x="0" y="0" width="104" height="134" rx="10" fill="#fff" stroke="#0b7178" stroke-width="2.5"/>
+    <rect x="14" y="18" width="52" height="8" rx="4" fill="#0a5a63"/>
+    <rect x="14" y="38" width="76" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="52" width="68" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="66" width="76" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="80" width="56" height="6" rx="3" fill="#c9d6dc"/>
+    <rect x="14" y="104" width="40" height="14" rx="7" fill="#2cc1b3"/>
+  </g>
+  <g transform="translate(176 58)">
+    <rect x="0" y="0" width="104" height="104" rx="12" fill="#fff" stroke="#0b7178" stroke-width="2.5"/>
+    <rect x="16" y="62" width="14" height="26" rx="3" fill="#2cc1b3"/>
+    <rect x="38" y="44" width="14" height="44" rx="3" fill="#0b7178"/>
+    <rect x="60" y="54" width="14" height="34" rx="3" fill="#2cc1b3"/>
+    <rect x="82" y="28" width="10" height="60" rx="3" fill="#0a5a63"/>
+    <polyline points="18,40 44,26 66,34 90,14" fill="none" stroke="#f2b01e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
